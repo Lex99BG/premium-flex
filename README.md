@@ -16,3 +16,4 @@
 - qrcode-generator, лиценз MIT (Kazuhiko Arase)
 - Geologica, лиценз SIL Open Font License
 - `snimki/primer.jpg`: Rachel Michetti, CC0
+- Иконките на Viber, WhatsApp и Facebook са от Simple Icons (CC0). Самите знаци са на техните фирми и стоят само на бутоните, които водят към тях.

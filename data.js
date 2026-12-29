@@ -44,7 +44,9 @@ const stn = o => here(o) && { new: 'За отделяне', sent: 'Чака кл
 
 /* ---------- памет ---------- */
 const KEY = 'pf-proba-1';
-const fresh = () => ({ edit: {}, added: [], gone: [], arch: [], cart: {}, saved: [], next: 1042, sales: [],
+// Данните на магазина: от публичната страница в Google Maps, 29.12.2026. Сменят се само тук
+const SHOP1 = { addr: 'ул. Орловска 2, 7330 Завет', tel: '089\u00a0231\u00a01417', intl: '359892311417', viber: 1, wa: 1, hours: [['Понеделник – петък', '8:00 – 19:00'], ['Събота', '8:30 – 14:00'], ['Неделя', 'почивен ден']], q: encodeURIComponent('Премиум Флекс ООД, ул. Орловска 2, Завет') };
+const fresh = () => ({ msgs: [{ id: 1, n: 'Елена Стоянова', c: 'elena@example.com', m: 'Имате ли вериги за сняг за гуми 195/65 R15?', t: NOW - 2 * 36e5 }], edit: {}, added: [], gone: [], arch: [], cart: {}, saved: [], next: 1042, sales: [],
   calls: [{ id: 1, n: 'Мехмед', tel: '0888 000 001', id0: 'heater', t: NOW - 25 * 6e4 }], waits: [{ id: 'battery60', em: 'клиент 1', t: NOW - 2 * DAY }, { id: 'battery60', em: 'клиент 2', t: NOW - DAY }, { id: 'battery60', em: 'клиент 3', t: NOW - 5e6 }], miss: { 'вериги за сняг': 23 }, backs: [], count: {},
   orders: [
     { no: 1041, t: NOW - 12 * 6e4, it: [['speakerbig', 1, 99]], name: 'Мария Иванова', tel: '0888 000 002', ship: 0, addr: 'Разград център', pay: 1, st: 'wait' },
