@@ -93,7 +93,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .fb{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.fb a{position:relative;height:clamp(340px,33vw,500px);border-radius:28px;overflow:hidden;color:var(--ink);scroll-snap-align:start}.fb img{width:100%;height:100%;object-fit:cover;display:block}.fb span{white-space:nowrap;position:absolute;left:14px;bottom:14px;background:#fffffff0;border-radius:99px;padding:9px 18px;font-weight:500}
 @media(max-width:900px){.fb{grid-auto-columns:72%}}
 .shopin{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:var(--ink);color:#fff;border-radius:28px;overflow:hidden}.shopin img{width:100%;height:100%;object-fit:cover;min-height:300px;max-height:560px;display:block}.shopin>div{padding:clamp(24px,4vw,60px);display:flex;flex-direction:column;justify-content:space-between;gap:36px}.shopin li{list-style:none;padding:16px 0;border-top:1px solid #444}.shopin ul{margin:0;padding:0}
-@media(max-width:760px){.shopin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1100px){.shopin{grid-template-columns:minmax(0,1fr)}.shopin img{height:auto;min-height:0;aspect-ratio:4/3}}
 
 
 .foot0{margin:clamp(84px,10vw,150px) clamp(10px,2.4vw,34px) 10px;background:#e3e3df;border-radius:28px;padding:clamp(28px,4vw,60px) clamp(20px,3.6vw,56px) 0;overflow:hidden}
