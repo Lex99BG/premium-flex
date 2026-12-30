@@ -106,6 +106,6 @@ document.addEventListener('click', e => {
   if (b.classList.contains('sv')) { const on = S.saved.includes(id), at = S.saved.indexOf(id); S.saved = on ? S.saved.filter(x => x != id) : [...S.saved, id]; save(); document.querySelectorAll(`.it[data-id="${CSS.escape(id)}"] .sv`).forEach(x => x.setAttribute('aria-pressed', !on)); mv(b.firstElementChild, [{ scale: .7 }, { scale: 1 }], { duration: 240, easing: SPR }); const here1 = location.hash == '#zapazeni'; if (here1) savedDraw(); if (!on) toast('Запазено'); else if (here1) toast('Премахнато', () => { if (!S.saved.includes(id)) S.saved.splice(at, 0, id); save(); location.hash == '#zapazeni' ? savedDraw() : show(1); }); else toast('Премахнато'); }
   else if (b.classList.contains('ad') && add(id)) okMark(b);
 });
-const NW = ['Доставка до автомат, офис или адрес', 'Плащане с Apple Pay и Google Pay', 'Наложен платеж', 'Вземане от магазина в Завет', 'Нова доставка на 12 януари'];
+const NW = ['Доставка до автомат, офис или адрес', 'Плащане с Apple Pay и Google Pay', 'Наложен платеж', 'Вземане от магазина в гр. Завет', 'Нова доставка на 12 януари'];
 $('news').innerHTML = [0, 1].map(r => `<div ${r ? 'aria-hidden="true"' : ''}>${NW.concat(NW).map(x => `<span>${x}</span>`).join('')}</div>`).join('');
 let barSmall = false; function bar() { $('bar').classList.toggle('small', barSmall && !$('hm').hidden); }

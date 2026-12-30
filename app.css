@@ -141,11 +141,11 @@ dialog::backdrop,#scan::backdrop{background:#0d0d0d00;transition:background .28s
 
 /* контакти */
 .kon{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;align-items:start}.kon>div{display:grid;gap:14px}.kon .cd{margin:0}.kon .wd{max-height:none}
-.kb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.kb .pill{min-height:54px;padding:0 10px}.kb .i{width:20px;height:20px;flex:none}#kf textarea{min-height:120px}
+.kb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.kb .pill{min-height:54px;padding:0 10px}.kb .i{width:20px;height:20px;flex:none}#kf textarea{min-height:120px;resize:none}
 .map{position:relative;margin-top:14px;height:clamp(380px,34vw,460px);border-radius:28px;overflow:hidden;background:#dfdfda;display:grid;place-items:end start}.map>svg,.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .mc{position:relative;background:#fff;box-shadow:0 6px 24px #0000001f;border-radius:22px;padding:18px 20px;margin:16px;display:grid;gap:10px;max-width:400px}.mc b{font-weight:600;font-size:19px;letter-spacing:-.03em}
 .ms1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mt1{display:block;margin-top:4px;overflow-wrap:anywhere}.rwm{align-items:start}
-@media(max-width:900px){.kon{grid-template-columns:minmax(0,1fr)}.map{height:auto;min-height:440px}.map>svg{height:840px;top:-300px}.mc{margin:12px;max-width:none;justify-self:stretch}}@media(max-width:640px){.kb{grid-template-columns:repeat(2,minmax(0,1fr))}.map{min-height:400px}}
+@media(max-width:900px){.kon{grid-template-columns:minmax(0,1fr)}.map{height:auto;min-height:440px}.map>svg{height:840px;top:-300px}.mc{margin:12px;max-width:none;justify-self:stretch}}@media(max-width:640px){.kb{grid-template-columns:repeat(2,minmax(0,1fr))}.map{min-height:440px}}
 @media(min-width:901px){.kon{align-items:stretch}#kf{grid-template-rows:auto auto minmax(0,1fr) auto;align-content:stretch}#kf form{grid-template-rows:auto auto minmax(0,1fr) auto auto;align-content:stretch}#kf .fl:has(textarea){grid-template-rows:auto minmax(120px,1fr);align-content:stretch}}
 @media(max-width:480px){.mc .acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.mc .pill{padding:0 8px;font-size:15px}}
 /* фирмените цветове на Viber, WhatsApp и Facebook, с бял надпис */
